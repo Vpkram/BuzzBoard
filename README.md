@@ -14,7 +14,7 @@ A Salesforce Lightning application for planning social media campaigns and manag
 - Brand data loaded with Data Import Wizard
 
 ## Deliverables
-- Project documentation: [BuzzBoard Project Documentation](BuzzBoard_Project_Documentation_Final.2.docx)
+- Project documentation: [BuzzBoard Project Documentation](BuzzBoard_Project_Documentation_Final%20%282%29.docx)
 - Test cases and screenshots: see the `screenshots` folder
 - Demo video: ADD YOUR VIDEO LINK HERE
 
